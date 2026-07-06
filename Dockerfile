@@ -1,1 +1,1 @@
-FROM 1337g/piped-backend:latest
+FROM 1337kavin/piped:latest
