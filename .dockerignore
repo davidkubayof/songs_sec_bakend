@@ -1,10 +1,10 @@
-﻿.*
+﻿.git
 build
 bin
-Dockerfile*
 docker-compose.yml
 *.bat
 LICENSE
 *.md
 data/
 testing/
+bg-helper/
